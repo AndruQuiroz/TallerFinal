@@ -1,0 +1,7 @@
+streamlit
+easyocr
+python-dotenv
+groq
+huggingface_hub
+Pillow
+numpy 
